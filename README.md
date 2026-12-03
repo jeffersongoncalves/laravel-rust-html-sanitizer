@@ -2,6 +2,10 @@
 
 # Laravel Rust HTML Sanitizer
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-html-sanitizer?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-html-sanitizer/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-html-sanitizer?style=flat-square)](LICENSE.md)
+
 Sanitize untrusted HTML in [Laravel for Rust](https://laravel.com/rust), built on [ammonia](https://crates.io/crates/ammonia). Only safe elements are kept. Links and media each have their own allowed URL schemes and relative-URL rule, you can allow extra attributes, and long input is capped.
 
 Rust port of [jeffersongoncalves/laravel-html-sanitizer](https://github.com/jeffersongoncalves/laravel-html-sanitizer), which wraps Symfony's HtmlSanitizer with the same defaults.

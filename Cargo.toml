@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-html-sanitizer"
+name = "jeffersongoncalves-laravel-rust-html-sanitizer"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "HTML sanitizer for Laravel for Rust: safe elements, separate link
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer"
 keywords = ["laravel", "html", "sanitizer", "xss", "security"]
+
+[lib]
+name = "laravel_rust_html_sanitizer"
 
 [dependencies]
 ammonia = "4.2.5"

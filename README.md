@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-html-sanitizer](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-html-sanitizer = "0.2"
+jeffersongoncalves-laravel-rust-html-sanitizer = "0.2"
 ```
 
 ```rust
